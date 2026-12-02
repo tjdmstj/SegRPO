@@ -254,6 +254,12 @@
     <p class="prose">SegRPO is a reinforcement learning method for code-switching text-to-speech. Each sampled utterance is divided at language switch points, and every segment is scored by its character error rate. Advantages are normalized within the rollout group separately for each segment, so a segment that all rollouts render equally well contributes no update and training concentrates on the segments that differ. All generated samples on this page share the CosyVoice2 backbone, and SegRPO is initialized from the SFT checkpoint.</p>
   </section>
 
+  <section id="overview">
+    <h2>MOS TEST/h2>
+    <p class="prose">We conducted MOS evaluations to assess the naturalness of the synthesized CS speech. For each matrix language, we randomly selected 16 input texts from the test sets and collected the speech synthesized by SFT, DPO, CS3, and SegRPO, together with the corresponding ground-truth speech, resulting in 40 samples per test set. For each language, five to six bilingual speakers of the matrix language and English rated all 40 samples. The raters scored the naturalness of each sample on a 5-point scale, where 1 and 5 indicate bad and excellent naturalness, respectively. </p>
+    <p class="prose">The MOS evaluations were conducted in collaboration with Podonos and additional professional evaluators with relevant linguistic expertise.  The evaluation interfaces are available at the following links: podonos.com/SegRPO/code-switch-cantonese, podonos.com/SegRPO/code-switch-japanese and podonos.com/SegRPO/code-switch-zh.<\p>
+  </section>
+
   <section id="systems">
     <h2>Systems</h2>
     <dl class="systems" id="system-list"></dl>
